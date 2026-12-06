@@ -5,3 +5,6 @@ openai
 requests
 python-dotenv
 pionex-py
+streamlit
+plotly
+streamlit-autorefresh
